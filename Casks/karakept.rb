@@ -1,6 +1,6 @@
 cask "karakept" do
-  version "2.7.0"
-  sha256 "dd9ccc79eb15add448586ff03040cae5f23ab9825ff3d8d687aa593f883f6527"
+  version "3.0.1"
+  sha256 "2673eef4ccb6e05d3b6ea7bb22bcf26e1057eb53b105d814af45c4757b1baaec"
 
   url "https://github.com/lmgarret/karakept-kmp/releases/download/v#{version}/Karakept-#{version}.dmg"
   name "Karakept"
