@@ -34,7 +34,7 @@ jobs:
       # Homebrew/actions publishes no tags, so the pin can only track main, which
       # moves on from it with every push upstream.
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # main  # zizmor: ignore[ref-version-mismatch]
+        uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # main  # zizmor: ignore[ref-version-mismatch]
 
       - name: Apply new version
         if: inputs.version != ''
